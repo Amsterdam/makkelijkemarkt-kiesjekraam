@@ -50,7 +50,7 @@
   },
   "dependencies": {
     "@keycloak/keycloak-admin-client": "^26.5.6",
-    "axios": "^1.6.0",
+    "axios": "^1.23.0",
     "connect-redis": "7.1.0",
     "cookie-parser": "1.4.7",
     "cors": "2.8.5",
